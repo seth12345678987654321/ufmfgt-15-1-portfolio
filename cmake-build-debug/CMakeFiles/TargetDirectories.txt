@@ -1,0 +1,3 @@
+C:/Users/sj8-thompson/CLionProjects/first_code/cmake-build-debug/CMakeFiles/first_code.dir
+C:/Users/sj8-thompson/CLionProjects/first_code/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/sj8-thompson/CLionProjects/first_code/cmake-build-debug/CMakeFiles/rebuild_cache.dir
